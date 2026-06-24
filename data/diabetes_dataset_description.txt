@@ -1,0 +1,22 @@
+BMIF 802 Lab 08 Dataset: Diabetes Regression Dataset
+====================================================
+
+File: diabetes_regression.csv
+Rows: 442 patient records
+Target column: target
+
+Goal of the lab:
+Use baseline medical measurements to predict a continuous disease progression score measured one year after baseline.
+
+Column descriptions:
+- age: age in years
+- sex: coded sex variable from the original dataset
+- bmi: body mass index
+- bp: average blood pressure
+- s1: total serum cholesterol
+- s2: low-density lipoproteins (LDL)
+- s3: high-density lipoproteins (HDL)
+- s4: total cholesterol / HDL ratio
+- s5: possibly log of serum triglycerides level
+- s6: blood sugar level
+- target: quantitative measure of disease progression one year after baseline
